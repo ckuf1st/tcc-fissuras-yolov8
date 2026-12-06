@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pt
+*.pkl
+*.env
+*.jpg
+*.png
+runs/
+data/
